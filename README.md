@@ -234,3 +234,7 @@ Python is needed only for development tests; fixtures are synthetic. See [README
 ## License
 
 [MIT](LICENSE). Copyright (c) 2026 MadMike. See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) for parser/runtime attribution. Run `--licenses` to display embedded notices even when only the EXE is copied.
+
+## Optional redistribution credit
+
+If you redistribute this plugin or a modified version, credit to **MadMike** in your README or release description is appreciated. This credit is optional under the MIT License and is not an additional license condition. MIT's copyright and license notice requirements still apply.
